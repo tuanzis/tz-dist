@@ -1,14 +1,17 @@
 {
     "name":  "音效轨道库",
-    "version":  "1.7.2",
-    "releasedAt":  "2026-10-27",
+    "version":  "1.9.0",
+    "releasedAt":  "2026-12-16",
     "minResolve":  "20.2.2",
-    "downloadUrl":  "https://tuanzis.github.io/tz-dist/downloads/sfx-track-library-v1.7.2.zip",
+    "downloadUrl":  "https://tuanzis.github.io/tz-dist/downloads/sfx-track-library-v1.9.0.zip",
     "pageUrl":  "https://tuanzis.github.io/tz-dist/",
     "notesUrl":  "https://tuanzis.github.io/tz-dist/更新说明.md",
-    "sha256":  "45c6755ed07964e3a3bcfe924f4f427783d8a9c6a0ef5b75208ce0ccd4f65d40",
-    "size":  227902,
+    "sha256":  "9448ed1bc2b1b07ef4545ee9014e7024f8b19f264d09e1acb36d93c045786e40",
+    "size":  376369,
     "notes":  [
-                  "抓取时文件“读不到”的位置，现在自动给出候选，不用手打路径：插件会看这台电脑资源管理器里打开过的网络位置、映射的网络驱动器、本机盘符、音效库来源和最近用过的位置，凡是共享名对得上的（比如 Mac 的 /Volumes/4_AIGC 对应 \\\\server1\\4_AIGC）会先确认文件真的在那里，再显示成一键按钮「✓ 用 \\\\server1\\4_AIGC」；其余位置在下拉里可选，也保留“选择文件夹 / 手动输入”。"
+                  "「整理音轨」默认在新副本上分五层整理，原时间线保留。人声、环境底噪、氛围音效、情绪音效、音乐用五种片段颜色区分。",
+                  "同层同声道格式尽量合轨。单独禁用的片段和整条静音轨分别排在对应层下方，保持停用。所有模式均取消删除未启用片段的选项。",
+                  "展开预览可看分类依据、手动改类和重新排轨。无法确认的素材会提示复核。复杂链接和保护轨留在上方。",
+                  "已通过模拟接口和面板测试。正式使用前请保护关键帧、特效、交叉淡化及特殊混音轨，整理后回听副本。"
               ]
 }
